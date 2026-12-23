@@ -1,0 +1,37 @@
+{
+  "conditions": "desktop, 10 Mbit/s, 40 ms latency, no CPU slowdown",
+  "runs": 5,
+  "versions": {
+    "initial": {
+      "score": 48,
+      "fcpMs": 782,
+      "lcpMs": 3134,
+      "tbtMs": 2444,
+      "speedIndexMs": 2032,
+      "ttiMs": 3585,
+      "scriptKb": 490,
+      "unusedScriptKb": 349
+    },
+    "virtual": {
+      "score": 98,
+      "fcpMs": 810,
+      "lcpMs": 1027,
+      "tbtMs": 7,
+      "speedIndexMs": 725,
+      "ttiMs": 977,
+      "scriptKb": 496,
+      "unusedScriptKb": 351
+    },
+    "optimized": {
+      "score": 100,
+      "fcpMs": 318,
+      "lcpMs": 526,
+      "tbtMs": 2,
+      "speedIndexMs": 400,
+      "ttiMs": 477,
+      "scriptKb": 92,
+      "unusedScriptKb": 44
+    }
+  },
+  "lighthouse": "13.9.1"
+}

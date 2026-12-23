@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ESNext", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "jsx": "react-jsx",
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noUncheckedIndexedAccess": true,
+    "noFallthroughCasesInSwitch": true,
+    "verbatimModuleSyntax": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "types": ["vite/client", "node"],
+    "rootDirs": ["./initial/src", "./measure/variants/data", "./measure/variants/memo", "./measure/variants/virtual"],
+    "paths": { "@shared/*": ["./shared/*"] }
+  },
+  "include": ["initial", "optimized", "shared", "tests", "measure", "vite.config.ts"]
+}

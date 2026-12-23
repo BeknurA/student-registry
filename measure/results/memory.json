@@ -1,0 +1,14 @@
+{
+  "initial": {
+    "loadedMb": 556,
+    "afterTypingMb": 2394
+  },
+  "data": {
+    "loadedMb": 532,
+    "afterTypingMb": 672
+  },
+  "optimized": {
+    "loadedMb": 168,
+    "afterTypingMb": 185
+  }
+}
