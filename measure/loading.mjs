@@ -39,7 +39,12 @@ for (const version of ['initial', 'virtual', 'optimized']) {
   for (let i = 0; i < RUNS; i += 1) {
     const chrome = await chromeLauncher.launch({ chromePath: process.env.CHROME_PATH, chromeFlags: ['--headless=new', '--no-sandbox'] });
     reports.push(await lighthouse(server.url, { port: chrome.port, output: 'html' }, SETTINGS));
-    chrome.kill();
+    try {
+      chrome.kill();
+    } catch (error) {
+      // Windows may still hold the temporary profile when it is deleted. The report is already complete.
+      if (error.code !== 'EPERM' && error.code !== 'EBUSY') throw error;
+    }
   }
   server.close();
 
