@@ -8,16 +8,16 @@ A React application with a table of 5,000 student records, kept in two versions:
 
 | Metric | Initial | Optimized | Improvement |
 | --- | ---: | ---: | ---: |
-| Type one letter in the search field | 845 ms | 17 ms | 98.0% |
-| Tick one row | 695 ms | 4.9 ms | 99.3% |
-| Sort by GPA | 2,079 ms | 16 ms | 99.2% |
-| Largest Contentful Paint | 3,134 ms | 526 ms | 83.2% |
-| Total Blocking Time | 2,444 ms | 2 ms | 99.9% |
+| Type one letter in the search field | 591 ms | 7.1 ms | 98.8% |
+| Tick one row | 499 ms | 2.1 ms | 99.6% |
+| Sort by GPA | 970 ms | 8.1 ms | 99.2% |
+| Largest Contentful Paint | 1,680 ms | 697 ms | 58.5% |
+| Total Blocking Time | 885 ms | 0 ms | 100.0% |
 | JavaScript loaded at start (gzip) | 490 kB | 92 kB | 81.2% |
-| Lighthouse performance score | 48 | 100 | |
+| Lighthouse performance score | 64 | 100 | |
 | Elements in the page | 70,076 | 422 | 99.4% |
 
-Medians of ten runs for the actions and five for loading, on a two-core machine. The files behind the numbers are in `measure/results`. On another computer the times will differ, and the ratio should stay similar.
+Medians of ten runs for the actions and five for loading, in Chrome 159 on a laptop with an Intel Core i5-13500H. The files behind the numbers are in `measure/results`. On another computer the times will differ, and the ratio should stay similar.
 
 ## Run
 
@@ -86,7 +86,7 @@ One letter typed, Chrome Performance panel, initial version:
 
 | Lighthouse, initial | Lighthouse, optimized |
 | --- | --- |
-| ![Score 48](docs/img/lighthouse-initial.png) | ![Score 100](docs/img/lighthouse-optimized.png) |
+| ![Score 64](docs/img/lighthouse-initial.png) | ![Score 100](docs/img/lighthouse-optimized.png) |
 
 ## Tests
 
@@ -111,4 +111,4 @@ This takes about ten minutes and overwrites `measure/results` and `docs/img`. Si
 | `npm run measure:loading` | Lighthouse and the bundle maps |
 | `npm run measure:profile` | React DevTools Profiler and the Chrome Performance panel |
 | `npm run measure:screenshots` | Pictures of the pages and reports |
-| `npm run measure:memory` | Memory of the tab process, Linux only |
+| `npm run measure:memory` | Memory of the tab process, Linux only. The saved values come from a separate Linux machine |

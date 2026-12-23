@@ -2,24 +2,24 @@
   "initial": {
     "tick": {
       "commits": 1,
-      "renderMs": 653.2,
+      "renderMs": 842.9,
       "componentsRendered": 5004
     },
     "type": {
       "commits": 1,
-      "renderMs": 693.8,
+      "renderMs": 611.4,
       "componentsRendered": 4963
     }
   },
   "optimized": {
     "tick": {
       "commits": 1,
-      "renderMs": 2.2,
+      "renderMs": 1.5,
       "componentsRendered": 53
     },
     "type": {
       "commits": 1,
-      "renderMs": 11.6,
+      "renderMs": 8.7,
       "componentsRendered": 52
     }
   }

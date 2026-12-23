@@ -2,135 +2,135 @@
   "repeats": 10,
   "versions": {
     "initial": {
-      "heapMb": 28.8,
+      "heapMb": 28.7,
       "elements": 70076,
       "type": {
-        "median": 844.7,
-        "min": 679.4,
-        "max": 1318.9
+        "median": 590.8,
+        "min": 379.9,
+        "max": 764.5
       },
       "tick": {
-        "median": 695.2,
-        "min": 640.3,
-        "max": 984.3
+        "median": 498.8,
+        "min": 457.3,
+        "max": 578.6
       },
       "sort": {
-        "median": 2079.3,
-        "min": 1975.5,
-        "max": 3100.5
+        "median": 970.5,
+        "min": 899.8,
+        "max": 1693.5
       },
-      "scrollScriptMs": 11.4
+      "scrollScriptMs": 6
     },
     "data": {
-      "heapMb": 29,
+      "heapMb": 28.7,
       "elements": 70076,
       "type": {
-        "median": 267.6,
-        "min": 244.1,
-        "max": 343.6
+        "median": 116.3,
+        "min": 104.3,
+        "max": 123.2
       },
       "tick": {
-        "median": 119.2,
-        "min": 106.8,
-        "max": 172.3
+        "median": 52.9,
+        "min": 50.7,
+        "max": 66.2
       },
       "sort": {
-        "median": 1614.2,
-        "min": 1469.5,
-        "max": 2046.3
+        "median": 611.8,
+        "min": 581.7,
+        "max": 668.1
       },
-      "scrollScriptMs": 10.9
+      "scrollScriptMs": 4.5
     },
     "memo": {
       "heapMb": 28.8,
       "elements": 70076,
       "type": {
-        "median": 158,
-        "min": 138.9,
-        "max": 240.4
+        "median": 82.7,
+        "min": 73.3,
+        "max": 86.2
       },
       "tick": {
-        "median": 59.4,
-        "min": 42.6,
-        "max": 75.5
+        "median": 23.5,
+        "min": 22.3,
+        "max": 25.7
       },
       "sort": {
-        "median": 1435.5,
-        "min": 1286.8,
-        "max": 1751.6
+        "median": 570.9,
+        "min": 551.2,
+        "max": 580.7
       },
-      "scrollScriptMs": 9.1
+      "scrollScriptMs": 5.1
     },
     "virtual": {
-      "heapMb": 6.7,
+      "heapMb": 6.6,
       "elements": 422,
       "type": {
-        "median": 19.1,
-        "min": 13.7,
-        "max": 22.4
+        "median": 7.2,
+        "min": 6.8,
+        "max": 8.9
       },
       "tick": {
-        "median": 17.4,
-        "min": 11.4,
-        "max": 19.8
+        "median": 6.5,
+        "min": 6.1,
+        "max": 7.9
       },
       "sort": {
-        "median": 26.3,
-        "min": 19.8,
-        "max": 35.9
+        "median": 10,
+        "min": 9.7,
+        "max": 11.9
       },
-      "scrollScriptMs": 174
+      "scrollScriptMs": 64.2
     },
     "optimized": {
-      "heapMb": 4.2,
+      "heapMb": 4.1,
       "elements": 422,
       "type": {
-        "median": 16.8,
-        "min": 12.2,
-        "max": 19.5
+        "median": 7.1,
+        "min": 7,
+        "max": 10.7
       },
       "tick": {
-        "median": 4.9,
-        "min": 4,
-        "max": 5.5
+        "median": 2.1,
+        "min": 2,
+        "max": 2.9
       },
       "sort": {
-        "median": 16,
-        "min": 14.7,
-        "max": 24.9
+        "median": 8.1,
+        "min": 7.8,
+        "max": 9.2
       },
-      "scrollScriptMs": 88
+      "scrollScriptMs": 32.9
     }
   },
   "sizes": {
     "initial": {
       "2000": {
-        "type": 250.4,
-        "tick": 195.7
+        "type": 178.3,
+        "tick": 136.7
       },
       "5000": {
-        "type": 844.7,
-        "tick": 695.2
+        "type": 590.8,
+        "tick": 498.8
       },
       "10000": {
-        "type": 2020.6,
-        "tick": 1494.7
+        "type": 785.2,
+        "tick": 675.8
       }
     },
     "optimized": {
       "2000": {
-        "type": 10.4,
-        "tick": 5.7
+        "type": 7.5,
+        "tick": 2.1
       },
       "5000": {
-        "type": 16.8,
-        "tick": 4.9
+        "type": 7.1,
+        "tick": 2.1
       },
       "10000": {
-        "type": 20.4,
-        "tick": 4.7
+        "type": 15.2,
+        "tick": 3.5
       }
     }
   },
-  "browser": "158.0.8127.107"
+  "browser": "159.0.8154.113"
 }
